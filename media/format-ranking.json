@@ -1,0 +1,68 @@
+{
+  "week_start": "2026-11-23",
+  "week_end": "2026-11-29",
+  "generated": "2026-11-30",
+  "basis": "No format had 2 or more videos this week (F1-F4 one video each, posted 28-29 Nov; F5 and F6 none), so every format falls under the fewer-than-2-videos rule and keeps its old order. There is no earlier ranking, so the old order is F1 to F6. Metrics combine TikTok, YouTube and Instagram posts (TikTok reported 0 views on every post); avg_watch_s is view-weighted and comes from Instagram only, since YouTube reports no watch time; ig_skip_rate is the view-weighted share of Instagram viewers who left in the first 3 seconds. Normal rule: (shares + saves) per 1,000 views, then average watch time, then total views.",
+  "ranking": [
+    {
+      "format": "F1",
+      "name": "Client translator",
+      "videos": 1,
+      "views": 66,
+      "shares_saves_per_1k": 0.0,
+      "comments_per_1k": 0.0,
+      "avg_watch_s": 3.27,
+      "ig_skip_rate": 0.593
+    },
+    {
+      "format": "F2",
+      "name": "The message to send",
+      "videos": 1,
+      "views": 30,
+      "shares_saves_per_1k": 0.0,
+      "comments_per_1k": 0.0,
+      "avg_watch_s": 1.56,
+      "ig_skip_rate": 1.0
+    },
+    {
+      "format": "F3",
+      "name": "Myth vs reality",
+      "videos": 1,
+      "views": 16,
+      "shares_saves_per_1k": 0.0,
+      "comments_per_1k": 0.0,
+      "avg_watch_s": 3.6,
+      "ig_skip_rate": 0.5
+    },
+    {
+      "format": "F4",
+      "name": "POV",
+      "videos": 1,
+      "views": 26,
+      "shares_saves_per_1k": 0.0,
+      "comments_per_1k": 0.0,
+      "avg_watch_s": 3.36,
+      "ig_skip_rate": 0.692
+    },
+    {
+      "format": "F5",
+      "name": "Mistakes countdown",
+      "videos": 0,
+      "views": 0,
+      "shares_saves_per_1k": null,
+      "comments_per_1k": null,
+      "avg_watch_s": null,
+      "ig_skip_rate": null
+    },
+    {
+      "format": "F6",
+      "name": "Chaos to calm",
+      "videos": 0,
+      "views": 0,
+      "shares_saves_per_1k": null,
+      "comments_per_1k": null,
+      "avg_watch_s": null,
+      "ig_skip_rate": null
+    }
+  ]
+}
