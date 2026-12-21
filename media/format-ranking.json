@@ -1,68 +1,68 @@
 {
-  "week_start": "2026-12-07",
-  "week_end": "2026-12-13",
-  "generated": "2026-12-14",
-  "basis": "No format had any shares or saves (0 on every video, every channel), so the fallback rule applies: average watch time, then lowest Instagram skip rate, then total views. F6 had only 1 video this week, so it goes last. Normal rule: (shares + saves) per 1,000 views, then average watch time, then total views. Metrics combine YouTube and Instagram posts dated 7 to 13 Dec 2026 (14 videos; YouTube metrics from Buffer, read 14 Dec). TikTok is left out because the channel is disconnected from Buffer (403), and the YouTube post of 12/12 vid-02 (F4) failed in Buffer. Instagram views, watch time, skip rate, saves and shares come from Windsor.ai, because Buffer's Instagram numbers lagged (0 views on several Reels Windsor counts). avg_watch_s is view-weighted and comes from Instagram only, since YouTube reports no watch time. ig_skip_rate is the view-weighted share of Instagram viewers who left in the first 3 seconds. Samples are tiny: F1 leads on one Instagram Reel with 2 views and a 13.4 s average watch; Instagram had 37 Reel views all week.",
+  "week_start": "2026-12-14",
+  "week_end": "2026-12-20",
+  "generated": "2026-12-21",
+  "basis": "No format had any shares or saves (0 on every video, every channel), so the fallback rule applies: average watch time, then lowest Instagram skip rate, then total views. F5, F2 and F6 had only 1 video each this week, so they go last in last week's order. Normal rule: (shares + saves) per 1,000 views, then average watch time, then total views. Metrics combine YouTube and Instagram posts dated 14 to 20 Dec 2026 (28 posts, 14 videos; YouTube metrics from Buffer, read 20 Dec 21:27 UTC). TikTok is left out because the channel is still disconnected from Buffer (403). The 20 Dec videos were uploaded to Buffer directly, not via jsDelivr, so they were matched to vid-01/vid-02 by posting slot and caption. Instagram views, watch time, skip rate, saves and shares come from Windsor.ai (they agree with Buffer this week). avg_watch_s is view-weighted and comes from Instagram only, since YouTube reports no watch time; ig_skip_rate is the view-weighted share of Instagram viewers who left in the first 3 seconds. Both are null for F2, F5 and F6, whose only Instagram Reel got 0 views. Samples are tiny: F3 leads on 10 Instagram views (11.3 s average on the 18 Dec Reel); F4's 5.31 s comes from one Reel with 5 views. F1 had the most views (150) and the lowest skip rate (49%). 8 of 14 Instagram Reels got 0 views this week.",
   "ranking": [
-    {
-      "format": "F1",
-      "name": "Client translator",
-      "videos": 2,
-      "views": 43,
-      "shares_saves_per_1k": 0.0,
-      "comments_per_1k": 0.0,
-      "avg_watch_s": 5.7,
-      "ig_skip_rate": 0.571
-    },
     {
       "format": "F3",
       "name": "Myth vs reality",
-      "videos": 2,
-      "views": 11,
+      "videos": 3,
+      "views": 37,
       "shares_saves_per_1k": 0.0,
       "comments_per_1k": 0.0,
-      "avg_watch_s": 3.69,
-      "ig_skip_rate": 0.75
+      "avg_watch_s": 8.27,
+      "ig_skip_rate": 0.6
     },
     {
       "format": "F4",
       "name": "POV",
-      "videos": 3,
-      "views": 99,
+      "videos": 2,
+      "views": 58,
       "shares_saves_per_1k": 0.0,
       "comments_per_1k": 0.0,
-      "avg_watch_s": 3.68,
-      "ig_skip_rate": 0.748
+      "avg_watch_s": 5.31,
+      "ig_skip_rate": 1.0
+    },
+    {
+      "format": "F1",
+      "name": "Client translator",
+      "videos": 6,
+      "views": 150,
+      "shares_saves_per_1k": 0.0,
+      "comments_per_1k": 0.0,
+      "avg_watch_s": 4.21,
+      "ig_skip_rate": 0.49
     },
     {
       "format": "F5",
       "name": "Mistakes countdown",
-      "videos": 2,
+      "videos": 1,
       "views": 21,
       "shares_saves_per_1k": 0.0,
       "comments_per_1k": 0.0,
-      "avg_watch_s": 2.44,
-      "ig_skip_rate": 1.0
+      "avg_watch_s": null,
+      "ig_skip_rate": null
     },
     {
       "format": "F2",
       "name": "The message to send",
-      "videos": 4,
-      "views": 42,
+      "videos": 1,
+      "views": 17,
       "shares_saves_per_1k": 0.0,
       "comments_per_1k": 0.0,
-      "avg_watch_s": 0.92,
-      "ig_skip_rate": 1.0
+      "avg_watch_s": null,
+      "ig_skip_rate": null
     },
     {
       "format": "F6",
       "name": "Chaos to calm",
       "videos": 1,
-      "views": 10,
+      "views": 12,
       "shares_saves_per_1k": 0.0,
       "comments_per_1k": 0.0,
-      "avg_watch_s": 1.96,
-      "ig_skip_rate": 0.8
+      "avg_watch_s": null,
+      "ig_skip_rate": null
     }
   ]
 }
